@@ -5,29 +5,33 @@ permalink: /no-more-hdr/privacy/
 lang: pt-BR
 ---
 
-Data de vigência: 4 de outubro de 2026
+Data de vigência: 6 de novembro de 2026
 
-O No More HDR ("o app") é feito pela airisu.dev ("nós"). O app encontra fotos HDR na sua biblioteca de fotos e cria cópias de faixa padrão (SDR) delas. Esta política explica o que o app faz com as suas informações.
+O No More HDR ("o app") é feito pela airisu.dev ("nós"). O app encontra fotos e vídeos HDR na sua biblioteca de fotos e cria cópias de faixa padrão (SDR) delas. Esta política explica o que o app faz com as suas informações.
 
-**Em resumo:** suas fotos são lidas e processadas no seu dispositivo e nunca são enviadas por nós. Não temos contas. O app exibe anúncios, fornecidos por um parceiro de publicidade terceirizado e que envolvem os dados descritos abaixo. Ele também usa o Google Firebase Analytics para entender como o app é usado, envia uma pequena quantidade de dados anônimos de desempenho e verifica se há atualizações do app.
+**Em resumo:** suas fotos e vídeos são lidos e processadas no seu dispositivo e nunca são enviadas por nós. Não temos contas. O app exibe anúncios, fornecidos por um parceiro de publicidade terceirizado e que envolvem os dados descritos abaixo. Ele também usa o Google Firebase Analytics para entender como o app é usado, envia uma pequena quantidade de dados anônimos de desempenho e verifica se há atualizações do app.
 
-## Suas fotos
+## Suas fotos e vídeos
 
-- **As fotos ficam no seu dispositivo.** O app lê suas fotos apenas para verificar se contêm dados HDR e para criar cópias SDR. Isso acontece no seu dispositivo. Não enviamos suas fotos, não as copiamos para um servidor nem as visualizamos, e não temos nenhum servidor que as receba.
-- **iCloud.** Se uma foto está armazenada no iCloud e não no seu dispositivo, o app pode pedir ao sistema que a baixe para que possa ser verificada. Esse download é feito pelo sistema Fotos da Apple, entre o seu dispositivo e a sua conta do iCloud. Ele não é enviado para nós.
-- **Permissão para a biblioteca de fotos.** O app pede acesso à sua biblioteca de fotos. Ele usa o acesso de leitura para encontrar fotos HDR e o acesso de gravação para salvar as cópias SDR que você cria. Você pode escolher "Acesso Limitado" e dar ao app apenas as fotos que selecionar; o app passa então a trabalhar somente com essas fotos. Você pode alterar isso a qualquer momento no app Ajustes do iOS, em No More HDR > Fotos. O app também permite importar fotos individuais com o seletor de fotos do sistema, em vez de conceder acesso à biblioteca; apenas as fotos que você escolher ficam disponíveis para o app.
-- **Seus originais.** O app não edita suas fotos originais. Ele adiciona novas cópias SDR. Apagar um original só é feito se você escolher, e o iOS pede que você confirme.
+- **As fotos e os vídeos ficam no seu dispositivo.** O app lê suas fotos e vídeos apenas para verificar se contêm dados HDR e para criar cópias SDR. Isso acontece no seu dispositivo, inclusive a conversão de vídeos. Não enviamos suas fotos ou vídeos, não os copiamos para um servidor nem os visualizamos, e não temos nenhum servidor que os receba.
+- **iCloud.** Se uma foto ou um vídeo está armazenado no iCloud e não no seu dispositivo, o app pode pedir ao sistema que a baixe para que possa ser verificada. Esse download é feito pelo sistema Fotos da Apple, entre o seu dispositivo e a sua conta do iCloud. Ele não é enviado para nós.
+- **Permissão para a biblioteca de fotos.** O app pede acesso à sua biblioteca de fotos. Ele usa o acesso de leitura para encontrar fotos e vídeos HDR e o acesso de gravação para salvar as cópias SDR que você cria. Você pode escolher "Acesso Limitado" e dar ao app apenas as fotos e os vídeos que selecionar; o app passa então a trabalhar somente com esses itens. Você pode alterar isso a qualquer momento no app Ajustes do iOS, em No More HDR > Fotos. O app também permite importar fotos e vídeos individuais com o seletor de fotos do sistema, em vez de conceder acesso à biblioteca; apenas os itens que você escolher ficam disponíveis para o app.
+- **Seus originais.** O app não edita suas fotos e vídeos originais. Ele adiciona novas cópias SDR. Apagar um original só é feito se você escolher, e o iOS pede que você confirme.
 
 ## O que o app armazena no seu dispositivo
 
 O app mantém o seguinte apenas no seu dispositivo, dentro do armazenamento do próprio app:
 
-- **Um índice de verificação (cache).** Para cada foto verificada pelo app, um registro com o identificador dela na biblioteca de fotos, a data de modificação, se tem HDR e quando foi verificada. Ele também mantém uma lista dos seus álbuns (identificador, título e quantidade de fotos) e de quais fotos pertencem a eles, para poder mostrar a contagem de HDR por álbum. Esse índice não contém conteúdo de imagem.
-- **Um registro das cópias que o app criou** (cópias "Corrigidas"): qual foto é uma cópia e de qual foto ela veio.
-- **Cópias privadas do app.** As cópias que você cria podem ficar guardadas dentro do app até você escolher salvá-las na sua biblioteca de fotos. As fotos que você importa com o seletor também são copiadas para o armazenamento do app, junto com o nome do arquivo, o tamanho e uma impressão digital (hash) usada para evitar importar a mesma foto duas vezes.
-- **Ajustes e pequenas preferências**, como o idioma escolhido, as opções de salvamento e se você já viu a introdução.
+- **Um índice de verificação (cache).** Para cada foto ou vídeo verificado pelo app, um registro com o identificador dele na biblioteca de fotos, a data de modificação, se tem HDR e quando foi verificada. Ele também mantém uma lista dos seus álbuns (identificador, título e quantidade de itens) e de quais itens pertencem a eles, para poder mostrar a contagem de HDR por álbum. Esse índice não contém conteúdo de imagem.
+- **Um registro das cópias que o app criou** (cópias "Corrigidas"): qual item é uma cópia e de qual item ela veio.
+- **Cópias privadas do app.** As cópias que você cria podem ficar guardadas dentro do app até você escolher salvá-las na sua biblioteca de fotos. As fotos e os vídeos que você importa com o seletor também são copiados para o armazenamento do app, junto com o nome do arquivo, o tamanho e uma impressão digital (hash) usada para evitar importar o mesmo item duas vezes.
+- **Ajustes e pequenas preferências**, como o idioma escolhido, as opções de salvamento, a qualidade do vídeo, o horário do lembrete e se você já viu a introdução.
 
 Nada disso é enviado para nós. Tudo é apagado quando você desinstala o app.
+
+## Notificações
+
+Se você ativar o lembrete em Ajustes > Lembrete, o app pede permissão ao iOS para exibir notificações. O lembrete é agendado no seu dispositivo e exibido pelo iOS no horário que você escolher. Não enviamos notificações push, e o app não tem nenhum servidor que pudesse enviá-las. O lembrete não contém nenhuma informação sobre suas fotos ou vídeos. Desative-o em Ajustes > Lembrete ou desative as notificações do app em Ajustes do iOS > No More HDR > Notificações.
 
 ## Informações enviadas para fora do seu dispositivo
 
@@ -47,7 +51,7 @@ Os anúncios podem ser personalizados se você permitir o rastreamento, e não s
 O app usa o Google Firebase Analytics, fornecido pelo Google, para nos ajudar a entender quais recursos são usados e como o app se comporta, para que possamos melhorá-lo. O Firebase Analytics pode coletar:
 
 - um identificador da instância do app gerado para esta instalação e o identificador de fornecedor (IDFV) do seu dispositivo;
-- eventos sobre como você usa o app (por exemplo, telas abertas e recursos usados). Não enviamos fotos, nomes de fotos nem qualquer coisa de dentro das suas fotos;
+- eventos sobre como você usa o app (por exemplo, telas abertas e recursos usados). Não enviamos fotos, vídeos, nomes de arquivos nem qualquer coisa de dentro das suas fotos ou vídeos;
 - informações do dispositivo e do app, como modelo, sistema operacional e versão, idioma, versão do app e localização aproximada derivada do seu endereço IP (não a localização precisa);
 - se você permitir o rastreamento quando o app perguntar, seu identificador de publicidade (IDFA).
 
@@ -65,7 +69,7 @@ Esse identificador não é o seu Apple ID, o seu identificador de publicidade ne
 
 ### Verificação de atualizações
 
-O app pode receber pequenas atualizações do seu código pelo ar, para que possamos corrigir bugs sem uma nova versão na App Store. Quando o app inicia, ele contata nosso serviço de atualizações para perguntar se há uma atualização disponível e a baixa, se houver. Como qualquer solicitação pela internet, isso revela seu endereço IP ao servidor, e a solicitação inclui a versão do app, a plataforma e detalhes da atualização. Nenhuma foto nem informação sobre fotos é incluída. As atualizações nunca alteram as permissões que o app tem.
+O app pode receber pequenas atualizações do seu código pelo ar, para que possamos corrigir bugs sem uma nova versão na App Store. Quando o app inicia, ele contata nosso serviço de atualizações para perguntar se há uma atualização disponível e a baixa, se houver. Como qualquer solicitação pela internet, isso revela seu endereço IP ao servidor, e a solicitação inclui a versão do app, a plataforma e detalhes da atualização. Nenhuma foto, nenhum vídeo nem informação sobre eles é incluída. As atualizações nunca alteram as permissões que o app tem.
 
 ### Relatos e mensagens que você escolhe enviar
 
@@ -73,7 +77,7 @@ O app tem links "Relatar um problema" e "Falar com o desenvolvedor" nos Ajustes.
 
 ### Compartilhamento
 
-Se você usar Compartilhar em uma foto, o app a entrega à folha de compartilhamento do iOS, e a foto vai para onde você escolher enviá-la. O app em si não a envia a lugar nenhum.
+Se você usar Compartilhar em uma foto ou um vídeo, o app o entrega à folha de compartilhamento do iOS, e ele vai para onde você escolher enviá-lo. O app em si não o envia a lugar nenhum.
 
 ### Links
 
@@ -83,18 +87,19 @@ Os links de Política de Privacidade e Suporte nos Ajustes abrem uma página da 
 
 - Não temos contas de usuário.
 - Não vendemos suas informações.
-- Não compartilhamos o conteúdo das suas fotos com ninguém.
+- Não compartilhamos o conteúdo das suas fotos ou vídeos com ninguém.
 - Não rastreamos você em apps e sites de outras empresas, a menos que você permita quando o app perguntar (veja Publicidade acima).
-- Não coletamos seu nome, seus contatos, sua localização precisa nem o conteúdo das suas fotos.
+- Não coletamos seu nome, seus contatos, sua localização precisa nem o conteúdo das suas fotos ou vídeos.
 
 ## Suas escolhas e controle
 
 - **Acesso às fotos:** altere ou revogue em Ajustes do iOS > No More HDR > Fotos.
-- **Limpar dados da verificação:** no app, vá em Ajustes > Cache. "Limpar cache da verificação" apaga o índice de verificação e verifica sua biblioteca novamente. "Limpar cache do app" também apaga as cópias privadas do app ainda não salvas na sua biblioteca e esquece quais fotos estão marcadas como Corrigidas. As fotos que você já salvou na biblioteca não são apagadas.
-- **Fotos importadas:** Ajustes > Fotos importadas > "Remover todas as fotos importadas" apaga as cópias mantidas dentro do app. Sua biblioteca de fotos não é alterada.
-- **Apagar tudo:** desinstalar o app apaga todos os dados que ele mantém no seu dispositivo. As cópias que você salvou na sua biblioteca de fotos são suas fotos e permanecem lá até você apagá-las.
+- **Limpar dados da verificação:** no app, vá em Ajustes > Cache. "Limpar cache da verificação" apaga o índice de verificação e verifica sua biblioteca novamente. "Limpar cache do app" também apaga as cópias privadas do app ainda não salvas na sua biblioteca e esquece quais itens estão marcados como Corrigidos. Os itens que você já salvou na biblioteca não são apagados.
+- **Fotos e vídeos importados:** Ajustes > Fotos e vídeos importados > "Remover todos os itens importados" apaga as cópias mantidas dentro do app. Sua biblioteca de fotos não é alterada.
+- **Apagar tudo:** desinstalar o app apaga todos os dados que ele mantém no seu dispositivo. As cópias que você salvou na sua biblioteca de fotos são suas e permanecem lá até você apagá-las.
 - **Análise de uso:** você pode impedir que o app compartilhe o identificador de publicidade a qualquer momento em Ajustes do iOS > Privacidade e Segurança > Rastreamento. Se quiser que seus dados de análise sejam apagados, entre em contato conosco em [airisu-dev@gmail.com](mailto:airisu-dev@gmail.com) com as informações de que precisamos para encontrá-los.
 - **Anúncios e rastreamento:** altere sua escolha em Ajustes do iOS > Privacidade e Segurança > Rastreamento ou desative os anúncios personalizados lá. Redefina seu identificador de publicidade no mesmo lugar.
+- **Lembrete:** desative em Ajustes > Lembrete ou desative as notificações em Ajustes do iOS > No More HDR > Notificações.
 - **Dados de desempenho:** como os dados são anônimos e não estão vinculados a você, não podemos consultar nem apagar os registros de uma pessoa específica. Se tiver dúvidas, entre em contato conosco em [airisu-dev@gmail.com](mailto:airisu-dev@gmail.com).
 
 ## Crianças

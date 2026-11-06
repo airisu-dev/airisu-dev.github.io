@@ -5,29 +5,33 @@ permalink: /no-more-hdr/privacy/
 lang: tr
 ---
 
-Yürürlük tarihi: 4 Ekim 2026
+Yürürlük tarihi: 6 Kasım 2026
 
-No More HDR ("uygulama"), airisu.dev ("biz") tarafından geliştirilmiştir. Uygulama, fotoğraf kütüphanenizdeki HDR fotoğrafları bulur ve bunların standart aralıklı (SDR) kopyalarını oluşturur. Bu politika, uygulamanın bilgilerinizle ne yaptığını açıklar.
+No More HDR ("uygulama"), airisu.dev ("biz") tarafından geliştirilmiştir. Uygulama, fotoğraf kütüphanenizdeki HDR fotoğraf ve videoları bulur ve bunların standart aralıklı (SDR) kopyalarını oluşturur. Bu politika, uygulamanın bilgilerinizle ne yaptığını açıklar.
 
-**Kısaca:** fotoğraflarınız cihazınızda okunur ve işlenir, bizim tarafımızdan asla yüklenmez. Hesap sistemimiz yoktur. Uygulama, üçüncü taraf bir reklam ortağı tarafından sağlanan ve aşağıda açıklanan verileri içeren reklamlar gösterir. Ayrıca uygulamanın nasıl kullanıldığını anlamak için Google Firebase Analytics kullanır, az miktarda anonim performans verisi gönderir ve uygulama güncellemelerini kontrol eder.
+**Kısaca:** fotoğraf ve videolarınız cihazınızda okunur ve işlenir, bizim tarafımızdan asla yüklenmez. Hesap sistemimiz yoktur. Uygulama, üçüncü taraf bir reklam ortağı tarafından sağlanan ve aşağıda açıklanan verileri içeren reklamlar gösterir. Ayrıca uygulamanın nasıl kullanıldığını anlamak için Google Firebase Analytics kullanır, az miktarda anonim performans verisi gönderir ve uygulama güncellemelerini kontrol eder.
 
-## Fotoğraflarınız
+## Fotoğraf ve videolarınız
 
-- **Fotoğraflar cihazınızda kalır.** Uygulama fotoğraflarınızı yalnızca HDR verisi içerip içermediklerini kontrol etmek ve SDR kopyalar oluşturmak için okur. Bu işlem cihazınızda gerçekleşir. Fotoğraflarınızı yüklemeyiz, bir sunucuya kopyalamayız veya incelemeyiz; onları alan bir sunucumuz da yoktur.
-- **iCloud.** Bir fotoğraf cihazınızda değil de iCloud’da saklanıyorsa, uygulama kontrol edebilmek için sistemden onu indirmesini isteyebilir. Bu indirme, cihazınız ile iCloud hesabınız arasında Apple’ın Fotoğraflar sistemi tarafından yapılır. Bize gönderilmez.
-- **Fotoğraf kütüphanesi izni.** Uygulama fotoğraf kütüphanenize erişim ister. HDR fotoğrafları bulmak için okuma erişimini, oluşturduğunuz SDR kopyaları kaydetmek için yazma erişimini kullanır. "Sınırlı Erişim"i seçip uygulamaya yalnızca seçtiğiniz fotoğrafları verebilirsiniz; bu durumda uygulama yalnızca bu fotoğraflarla çalışır. Bunu istediğiniz zaman iOS Ayarlar uygulamasında, No More HDR > Fotoğraflar altından değiştirebilirsiniz. Uygulama ayrıca kütüphane erişimi vermek yerine sistem fotoğraf seçicisiyle tek tek fotoğraf içe aktarmanıza da olanak tanır; uygulamaya yalnızca seçtiğiniz fotoğraflar sunulur.
-- **Orijinalleriniz.** Uygulama orijinal fotoğraflarınızı düzenlemez. Yeni SDR kopyalar ekler. Bir orijinalin silinmesi yalnızca siz seçerseniz yapılır ve iOS sizden onay ister.
+- **Fotoğraf ve videolar cihazınızda kalır.** Uygulama fotoğraf ve videolarınızı yalnızca HDR verisi içerip içermediklerini kontrol etmek ve SDR kopyalar oluşturmak için okur. Bu işlem, videoların dönüştürülmesi dahil, cihazınızda gerçekleşir. Fotoğraf ve videolarınızı yüklemeyiz, bir sunucuya kopyalamayız veya incelemeyiz; onları alan bir sunucumuz da yoktur.
+- **iCloud.** Bir fotoğraf veya video cihazınızda değil de iCloud’da saklanıyorsa, uygulama kontrol edebilmek için sistemden onu indirmesini isteyebilir. Bu indirme, cihazınız ile iCloud hesabınız arasında Apple’ın Fotoğraflar sistemi tarafından yapılır. Bize gönderilmez.
+- **Fotoğraf kütüphanesi izni.** Uygulama fotoğraf kütüphanenize erişim ister. HDR fotoğraf ve videoları bulmak için okuma erişimini, oluşturduğunuz SDR kopyaları kaydetmek için yazma erişimini kullanır. "Sınırlı Erişim"i seçip uygulamaya yalnızca seçtiğiniz fotoğraf ve videoları verebilirsiniz; bu durumda uygulama yalnızca bu öğelerle çalışır. Bunu istediğiniz zaman iOS Ayarlar uygulamasında, No More HDR > Fotoğraflar altından değiştirebilirsiniz. Uygulama ayrıca kütüphane erişimi vermek yerine sistem fotoğraf seçicisiyle tek tek fotoğraf ve video içe aktarmanıza da olanak tanır; uygulamaya yalnızca seçtiğiniz öğeler sunulur.
+- **Orijinalleriniz.** Uygulama orijinal fotoğraf ve videolarınızı düzenlemez. Yeni SDR kopyalar ekler. Bir orijinalin silinmesi yalnızca siz seçerseniz yapılır ve iOS sizden onay ister.
 
 ## Uygulamanın cihazınızda sakladıkları
 
 Uygulama aşağıdakileri yalnızca cihazınızda, uygulamanın kendi depolama alanında tutar:
 
-- **Bir tarama dizini (önbellek).** Uygulamanın kontrol ettiği her fotoğraf için fotoğraf kütüphanesi tanımlayıcısı, değiştirilme zamanı, HDR içerip içermediği ve ne zaman kontrol edildiğinin kaydı. Ayrıca albüm başına HDR sayılarını gösterebilmek için albümlerinizin (tanımlayıcı, başlık ve fotoğraf sayısı) ve hangi fotoğrafların hangi albümlere ait olduğunun bir listesini tutar. Bu dizin görüntü içeriği içermez.
-- **Uygulamanın oluşturduğu kopyaların kaydı** ("Düzeltilmiş" kopyalar): hangi fotoğrafın bir kopya olduğu ve hangi fotoğraftan geldiği.
-- **Uygulamaya özel kopyalar.** Oluşturduğunuz kopyalar, fotoğraf kütüphanenize kaydetmeyi seçene kadar uygulamanın içinde tutulabilir. Seçiciyle içe aktardığınız fotoğraflar da dosya adı, boyutu ve aynı fotoğrafın iki kez içe aktarılmasını önlemek için kullanılan bir parmak iziyle (hash) birlikte uygulamanın depolama alanına kopyalanır.
-- **Ayarlar ve küçük tercihler**, örneğin seçtiğiniz dil, kaydetme seçenekleri ve tanıtımı görüp görmediğiniz.
+- **Bir tarama dizini (önbellek).** Uygulamanın kontrol ettiği her fotoğraf veya video için fotoğraf kütüphanesi tanımlayıcısı, değiştirilme zamanı, HDR içerip içermediği ve ne zaman kontrol edildiğinin kaydı. Ayrıca albüm başına HDR sayılarını gösterebilmek için albümlerinizin (tanımlayıcı, başlık ve öğe sayısı) ve hangi öğelerin hangi albümlere ait olduğunun bir listesini tutar. Bu dizin görüntü içeriği içermez.
+- **Uygulamanın oluşturduğu kopyaların kaydı** ("Düzeltilmiş" kopyalar): hangi öğenin bir kopya olduğu ve hangi öğeden geldiği.
+- **Uygulamaya özel kopyalar.** Oluşturduğunuz kopyalar, fotoğraf kütüphanenize kaydetmeyi seçene kadar uygulamanın içinde tutulabilir. Seçiciyle içe aktardığınız fotoğraf ve videolar da dosya adı, boyutu ve aynı öğenin iki kez içe aktarılmasını önlemek için kullanılan bir parmak iziyle (hash) birlikte uygulamanın depolama alanına kopyalanır.
+- **Ayarlar ve küçük tercihler**, örneğin seçtiğiniz dil, kaydetme seçenekleri, video kalitesi, hatırlatıcı saatiniz ve tanıtımı görüp görmediğiniz.
 
 Bunların hiçbiri bize gönderilmez. Uygulamayı kaldırdığınızda hepsi silinir.
+
+## Bildirimler
+
+Ayarlar > Hatırlatıcı bölümünden hatırlatıcıyı açarsanız, uygulama iOS’tan bildirim gösterme izni ister. Hatırlatıcı cihazınızda zamanlanır ve seçtiğiniz saatte iOS tarafından gösterilir. Anlık bildirim göndermeyiz ve uygulamanın bunu yapabilecek bir sunucusu yoktur. Hatırlatıcı, fotoğraf veya videolarınız hakkında hiçbir bilgi içermez. Bunu Ayarlar > Hatırlatıcı bölümünden kapatın veya iOS Ayarlar > No More HDR > Bildirimler bölümünden uygulamanın bildirimlerini kapatın.
 
 ## Cihazınızdan gönderilen bilgiler
 
@@ -47,7 +51,7 @@ Uygulama Google AdMob ("reklam ortağımız") tarafından sağlanan reklamlar g�
 Uygulama, hangi özelliklerin kullanıldığını ve uygulamanın nasıl performans gösterdiğini anlamamıza yardımcı olmak ve böylece onu geliştirmek için Google tarafından sağlanan Google Firebase Analytics’i kullanır. Firebase Analytics şunları toplayabilir:
 
 - bu kurulum için oluşturulan bir uygulama örneği tanımlayıcısı ve cihazınızın satıcı tanımlayıcısı (IDFV);
-- uygulamayı nasıl kullandığınıza dair olaylar (örneğin açılan ekranlar ve kullanılan özellikler). Fotoğrafları, fotoğraf adlarını veya fotoğraflarınızın içindeki hiçbir şeyi göndermeyiz;
+- uygulamayı nasıl kullandığınıza dair olaylar (örneğin açılan ekranlar ve kullanılan özellikler). Fotoğrafları, videoları, dosya adlarını veya fotoğraf ve videolarınızın içindeki hiçbir şeyi göndermeyiz;
 - model, işletim sistemi ve sürümü, dil, uygulama sürümü gibi cihaz ve uygulama bilgileri ile IP adresinizden türetilen yaklaşık konum (hassas konum değil);
 - uygulama istediğinde izlemeye izin verirseniz, reklam tanımlayıcınız (IDFA).
 
@@ -65,7 +69,7 @@ Bu tanımlayıcı Apple Kimliğiniz, reklam tanımlayıcınız veya kim olduğun
 
 ### Güncelleme kontrolleri
 
-Uygulama, kodunda yapılan küçük güncellemeleri havadan alabilir; böylece App Store’da yeni bir sürüm yayımlamadan hataları düzeltebiliriz. Uygulama başladığında güncelleme hizmetimizle iletişime geçerek bir güncelleme olup olmadığını sorar ve varsa indirir. Her internet isteğinde olduğu gibi bu, IP adresinizi sunucuya gösterir ve istek uygulamanın sürümünü, platformunu ve güncelleme ayrıntılarını içerir. Hiçbir fotoğraf veya fotoğraf bilgisi dahil edilmez. Güncellemeler uygulamanın sahip olduğu izinleri asla değiştirmez.
+Uygulama, kodunda yapılan küçük güncellemeleri havadan alabilir; böylece App Store’da yeni bir sürüm yayımlamadan hataları düzeltebiliriz. Uygulama başladığında güncelleme hizmetimizle iletişime geçerek bir güncelleme olup olmadığını sorar ve varsa indirir. Her internet isteğinde olduğu gibi bu, IP adresinizi sunucuya gösterir ve istek uygulamanın sürümünü, platformunu ve güncelleme ayrıntılarını içerir. Hiçbir fotoğraf, video veya bunlara ilişkin bilgi dahil edilmez. Güncellemeler uygulamanın sahip olduğu izinleri asla değiştirmez.
 
 ### Göndermeyi seçtiğiniz raporlar ve mesajlar
 
@@ -73,7 +77,7 @@ Uygulamanın Ayarlar bölümünde "Sorun bildir" ve "Geliştiriciyle iletişime 
 
 ### Paylaşım
 
-Bir fotoğrafta Paylaş’ı kullanırsanız, uygulama onu iOS paylaşım sayfasına verir ve fotoğraf, göndermeyi seçtiğiniz yere gider. Uygulamanın kendisi onu hiçbir yere göndermez.
+Bir fotoğraf veya videoda Paylaş’ı kullanırsanız, uygulama onu iOS paylaşım sayfasına verir ve göndermeyi seçtiğiniz yere gider. Uygulamanın kendisi onu hiçbir yere göndermez.
 
 ### Bağlantılar
 
@@ -83,18 +87,19 @@ Ayarlar’daki Gizlilik Politikası ve Destek bağlantıları tarayıcınızda b
 
 - Kullanıcı hesaplarımız yoktur.
 - Bilgilerinizi satmayız.
-- Fotoğraflarınızın içeriğini kimseyle paylaşmayız.
+- Fotoğraf ve videolarınızın içeriğini kimseyle paylaşmayız.
 - Uygulama sorduğunda izin vermediğiniz sürece sizi diğer şirketlerin uygulamaları ve web siteleri arasında izlemeyiz (yukarıdaki Reklamlar bölümüne bakın).
-- Adınızı, kişilerinizi, hassas konumunuzu veya fotoğraflarınızın içeriğini toplamayız.
+- Adınızı, kişilerinizi, hassas konumunuzu veya fotoğraf ve videolarınızın içeriğini toplamayız.
 
 ## Seçimleriniz ve denetiminiz
 
 - **Fotoğraf erişimi:** iOS Ayarlar > No More HDR > Fotoğraflar bölümünden değiştirin veya geri alın.
-- **Tarama verilerini temizleme:** uygulamada Ayarlar > Önbellek bölümüne gidin. "Tarama önbelleğini temizle" tarama dizinini siler ve kütüphanenizi yeniden kontrol eder. "Uygulama önbelleğini temizle" ayrıca kütüphanenize henüz kaydedilmemiş uygulamaya özel kopyaları siler ve hangi fotoğrafların Düzeltildi olarak işaretlendiğini unutur. Kütüphanenize zaten kaydettiğiniz fotoğraflar silinmez.
-- **İçe aktarılan fotoğraflar:** Ayarlar > İçe aktarılan fotoğraflar > "İçe aktarılan tüm fotoğrafları kaldır", uygulamanın içinde tutulan kopyaları siler. Fotoğraf kütüphaneniz değişmez.
-- **Her şeyi silme:** uygulamayı kaldırmak, cihazınızda tuttuğu tüm verileri siler. Fotoğraf kütüphanenize kaydettiğiniz kopyalar sizin fotoğraflarınızdır ve siz silene kadar orada kalır.
+- **Tarama verilerini temizleme:** uygulamada Ayarlar > Önbellek bölümüne gidin. "Tarama önbelleğini temizle" tarama dizinini siler ve kütüphanenizi yeniden kontrol eder. "Uygulama önbelleğini temizle" ayrıca kütüphanenize henüz kaydedilmemiş uygulamaya özel kopyaları siler ve hangi öğelerin Düzeltildi olarak işaretlendiğini unutur. Kütüphanenize zaten kaydettiğiniz öğeler silinmez.
+- **İçe aktarılan fotoğraf ve videolar:** Ayarlar > İçe aktarılan fotoğraf ve videolar > "İçe aktarılan tüm öğeleri kaldır", uygulamanın içinde tutulan kopyaları siler. Fotoğraf kütüphaneniz değişmez.
+- **Her şeyi silme:** uygulamayı kaldırmak, cihazınızda tuttuğu tüm verileri siler. Fotoğraf kütüphanenize kaydettiğiniz kopyalar size aittir ve siz silene kadar orada kalır.
 - **Analiz:** uygulamanın reklam tanımlayıcısını paylaşmasını istediğiniz zaman iOS Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden durdurabilirsiniz. Analiz verilerinizin silinmesini isterseniz, bulabilmemiz için gereken ayrıntılarla birlikte [airisu-dev@gmail.com](mailto:airisu-dev@gmail.com) adresinden bize ulaşın.
 - **Reklamlar ve izleme:** seçiminizi iOS Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden değiştirin veya kişiselleştirilmiş reklamları oradan kapatın. Reklam tanımlayıcınızı aynı yerden sıfırlayın.
+- **Hatırlatıcı:** Ayarlar > Hatırlatıcı bölümünden kapatın veya iOS Ayarlar > No More HDR > Bildirimler bölümünden bildirimleri kapatın.
 - **Performans verileri:** veriler anonim olduğu ve sizinle ilişkilendirilmediği için belirli bir kişiye ait kayıtları arayıp silemeyiz. Sorularınız varsa [airisu-dev@gmail.com](mailto:airisu-dev@gmail.com) adresinden bize ulaşın.
 
 ## Çocuklar

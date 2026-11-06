@@ -10,6 +10,6 @@ permalink: /
 
 <h2 class="project-name">No More HDR</h2>
 
-<p class="project-description">Çekilen fotoğraflar, görüntülerken ya da paylaşırken telefonunuzun fazla parlak görünmesine neden olur. Buna gizli HDR denir: fotoğrafın içinde saklı fazladan parlaklık. No More HDR bu fotoğrafları bulur ve normal SDR kopyalara dönüştürür.</p>
+<p class="project-description">Çekilen fotoğraf ve videolar, görüntülerken ya da paylaşırken telefonunuzun fazla parlak görünmesine neden olur. Buna gizli HDR denir: dosyanın içinde saklı fazladan parlaklık. No More HDR bu fotoğraf ve videoları bulur ve normal SDR kopyalara dönüştürür.</p>
 
 <a class="project-link" href="/no-more-hdr/">No More HDR hakkında bilgi edinin</a>

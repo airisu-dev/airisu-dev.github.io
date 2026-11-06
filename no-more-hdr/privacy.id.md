@@ -5,29 +5,33 @@ permalink: /no-more-hdr/privacy/
 lang: id
 ---
 
-Tanggal berlaku: 4 Oktober 2026
+Tanggal berlaku: 6 November 2026
 
-No More HDR ("aplikasi") dibuat oleh airisu.dev ("kami"). Aplikasi menemukan foto HDR di pustaka foto Anda dan membuat salinan rentang standar (SDR) darinya. Kebijakan ini menjelaskan apa yang dilakukan aplikasi dengan informasi Anda.
+No More HDR ("aplikasi") dibuat oleh airisu.dev ("kami"). Aplikasi menemukan foto dan video HDR di pustaka foto Anda dan membuat salinan rentang standar (SDR) darinya. Kebijakan ini menjelaskan apa yang dilakukan aplikasi dengan informasi Anda.
 
-**Singkatnya:** foto Anda dibaca dan diproses di perangkat Anda dan tidak pernah kami unggah. Kami tidak memiliki akun. Aplikasi menampilkan iklan, yang disediakan oleh mitra periklanan pihak ketiga dan melibatkan data yang dijelaskan di bawah. Aplikasi juga menggunakan Google Firebase Analytics untuk memahami bagaimana aplikasi digunakan, mengirim sedikit data kinerja anonim, dan memeriksa pembaruan aplikasi.
+**Singkatnya:** foto dan video Anda dibaca dan diproses di perangkat Anda dan tidak pernah kami unggah. Kami tidak memiliki akun. Aplikasi menampilkan iklan, yang disediakan oleh mitra periklanan pihak ketiga dan melibatkan data yang dijelaskan di bawah. Aplikasi juga menggunakan Google Firebase Analytics untuk memahami bagaimana aplikasi digunakan, mengirim sedikit data kinerja anonim, dan memeriksa pembaruan aplikasi.
 
-## Foto Anda
+## Foto dan video Anda
 
-- **Foto tetap berada di perangkat Anda.** Aplikasi membaca foto Anda hanya untuk memeriksa apakah foto berisi data HDR dan untuk membuat salinan SDR. Ini terjadi di perangkat Anda. Kami tidak mengunggah, menyalin ke server, atau melihat foto Anda, dan kami tidak memiliki server yang menerimanya.
-- **iCloud.** Jika sebuah foto disimpan di iCloud dan bukan di perangkat Anda, aplikasi dapat meminta sistem untuk mengunduhnya agar dapat diperiksa. Pengunduhan itu dilakukan oleh sistem Foto Apple, antara perangkat Anda dan akun iCloud Anda. Data tersebut tidak dikirim kepada kami.
-- **Izin pustaka foto.** Aplikasi meminta akses ke pustaka foto Anda. Aplikasi menggunakan akses baca untuk menemukan foto HDR dan akses tulis untuk menyimpan salinan SDR yang Anda buat. Anda dapat memilih "Akses Terbatas" dan memberikan kepada aplikasi hanya foto yang Anda pilih; aplikasi kemudian hanya bekerja dengan foto tersebut. Anda dapat mengubahnya kapan saja di aplikasi Pengaturan iOS, di bawah No More HDR > Foto. Aplikasi juga memungkinkan Anda mengimpor foto satu per satu dengan pemilih foto sistem alih-alih memberikan akses pustaka; hanya foto yang Anda pilih yang tersedia bagi aplikasi.
-- **Foto asli Anda.** Aplikasi tidak mengedit foto asli Anda. Aplikasi menambahkan salinan SDR baru. Penghapusan foto asli hanya dilakukan jika Anda memilihnya, dan iOS meminta Anda untuk mengonfirmasi.
+- **Foto dan video tetap berada di perangkat Anda.** Aplikasi membaca foto dan video Anda hanya untuk memeriksa apakah berisi data HDR dan untuk membuat salinan SDR. Ini terjadi di perangkat Anda, termasuk saat mengonversi video. Kami tidak mengunggah, menyalin ke server, atau melihat foto atau video Anda, dan kami tidak memiliki server yang menerimanya.
+- **iCloud.** Jika sebuah foto atau video disimpan di iCloud dan bukan di perangkat Anda, aplikasi dapat meminta sistem untuk mengunduhnya agar dapat diperiksa. Pengunduhan itu dilakukan oleh sistem Foto Apple, antara perangkat Anda dan akun iCloud Anda. Data tersebut tidak dikirim kepada kami.
+- **Izin pustaka foto.** Aplikasi meminta akses ke pustaka foto Anda. Aplikasi menggunakan akses baca untuk menemukan foto dan video HDR dan akses tulis untuk menyimpan salinan SDR yang Anda buat. Anda dapat memilih "Akses Terbatas" dan memberikan kepada aplikasi hanya foto dan video yang Anda pilih; aplikasi kemudian hanya bekerja dengan item tersebut. Anda dapat mengubahnya kapan saja di aplikasi Pengaturan iOS, di bawah No More HDR > Foto. Aplikasi juga memungkinkan Anda mengimpor foto dan video satu per satu dengan pemilih foto sistem alih-alih memberikan akses pustaka; hanya item yang Anda pilih yang tersedia bagi aplikasi.
+- **File asli Anda.** Aplikasi tidak mengedit foto atau video asli Anda. Aplikasi menambahkan salinan SDR baru. Penghapusan foto asli hanya dilakukan jika Anda memilihnya, dan iOS meminta Anda untuk mengonfirmasi.
 
 ## Apa yang disimpan aplikasi di perangkat Anda
 
 Aplikasi menyimpan hal-hal berikut hanya di perangkat Anda, di dalam penyimpanan milik aplikasi sendiri:
 
-- **Indeks pemindaian (cache).** Untuk setiap foto yang telah diperiksa aplikasi, sebuah catatan berisi pengenal pustaka fotonya, waktu modifikasinya, apakah foto memiliki HDR, dan kapan foto diperiksa. Aplikasi juga menyimpan daftar album Anda (pengenal, judul, dan jumlah foto) serta foto mana yang termasuk di dalamnya, sehingga dapat menampilkan jumlah HDR per album. Indeks ini tidak berisi konten gambar.
-- **Catatan salinan yang dibuat aplikasi** (salinan "Diperbaiki"): foto mana yang merupakan salinan, dan dari foto mana salinan itu berasal.
-- **Salinan privat aplikasi.** Salinan yang Anda buat dapat disimpan di dalam aplikasi sampai Anda memilih untuk menyimpannya ke pustaka foto Anda. Foto yang Anda impor dengan pemilih juga disalin ke penyimpanan aplikasi, beserta nama file, ukuran, dan sidik jari (hash) yang digunakan untuk menghindari pengimporan foto yang sama dua kali.
-- **Pengaturan dan preferensi kecil**, seperti bahasa pilihan Anda, opsi penyimpanan, dan apakah Anda sudah melihat pengantar.
+- **Indeks pemindaian (cache).** Untuk setiap foto atau video yang telah diperiksa aplikasi, sebuah catatan berisi pengenal pustaka fotonya, waktu modifikasinya, apakah memiliki HDR, dan kapan diperiksa. Aplikasi juga menyimpan daftar album Anda (pengenal, judul, dan jumlah item) serta item mana yang termasuk di dalamnya, sehingga dapat menampilkan jumlah HDR per album. Indeks ini tidak berisi konten gambar.
+- **Catatan salinan yang dibuat aplikasi** (salinan "Diperbaiki"): item mana yang merupakan salinan, dan dari item mana salinan itu berasal.
+- **Salinan privat aplikasi.** Salinan yang Anda buat dapat disimpan di dalam aplikasi sampai Anda memilih untuk menyimpannya ke pustaka foto Anda. Foto dan video yang Anda impor dengan pemilih juga disalin ke penyimpanan aplikasi, beserta nama file, ukuran, dan sidik jari (hash) yang digunakan untuk menghindari pengimporan item yang sama dua kali.
+- **Pengaturan dan preferensi kecil**, seperti bahasa pilihan Anda, opsi penyimpanan, kualitas video, waktu pengingat Anda, dan apakah Anda sudah melihat pengantar.
 
 Tidak satu pun dari ini dikirim kepada kami. Semuanya dihapus saat Anda menghapus aplikasi.
+
+## Notifikasi
+
+Jika Anda mengaktifkan pengingat di Pengaturan > Pengingat, aplikasi meminta izin iOS untuk menampilkan notifikasi. Pengingat dijadwalkan di perangkat Anda dan ditampilkan oleh iOS pada waktu yang Anda pilih. Kami tidak mengirim notifikasi push, dan aplikasi tidak memiliki server yang dapat melakukannya. Pengingat tidak berisi informasi tentang foto atau video Anda. Matikan di Pengaturan > Pengingat, atau matikan notifikasi untuk aplikasi di Pengaturan iOS > No More HDR > Notifikasi.
 
 ## Informasi yang dikirim dari perangkat Anda
 
@@ -47,7 +51,7 @@ Iklan dapat dipersonalisasi jika Anda mengizinkan pelacakan, dan tidak dipersona
 Aplikasi menggunakan Google Firebase Analytics, yang disediakan oleh Google, untuk membantu kami memahami fitur mana yang digunakan dan bagaimana kinerja aplikasi, sehingga kami dapat memperbaikinya. Firebase Analytics dapat mengumpulkan:
 
 - pengenal instans aplikasi yang dibuat untuk instalasi ini, dan pengenal vendor (IDFV) perangkat Anda;
-- peristiwa tentang cara Anda menggunakan aplikasi (misalnya layar yang dibuka dan fitur yang digunakan). Kami tidak mengirim foto, nama foto, atau apa pun dari dalam foto Anda;
+- peristiwa tentang cara Anda menggunakan aplikasi (misalnya layar yang dibuka dan fitur yang digunakan). Kami tidak mengirim foto, video, nama file, atau apa pun dari dalam foto atau video Anda;
 - informasi perangkat dan aplikasi seperti model, sistem operasi dan versinya, bahasa, versi aplikasi, dan perkiraan lokasi yang diturunkan dari alamat IP Anda (bukan lokasi tepat);
 - jika Anda mengizinkan pelacakan saat aplikasi bertanya, pengenal iklan (IDFA) Anda.
 
@@ -65,7 +69,7 @@ Pengenal ini bukan Apple ID Anda, bukan pengenal iklan Anda, dan bukan sesuatu y
 
 ### Pemeriksaan pembaruan
 
-Aplikasi dapat menerima pembaruan kecil pada kodenya secara over-the-air, sehingga kami dapat memperbaiki bug tanpa rilis baru di App Store. Saat aplikasi dimulai, aplikasi menghubungi layanan pembaruan kami untuk menanyakan apakah ada pembaruan, dan mengunduhnya jika ada. Seperti permintaan internet pada umumnya, hal ini menampakkan alamat IP Anda kepada server, dan permintaan tersebut menyertakan versi aplikasi, platform, dan detail pembaruan. Tidak ada foto atau informasi foto yang disertakan. Pembaruan tidak pernah mengubah izin yang dimiliki aplikasi.
+Aplikasi dapat menerima pembaruan kecil pada kodenya secara over-the-air, sehingga kami dapat memperbaiki bug tanpa rilis baru di App Store. Saat aplikasi dimulai, aplikasi menghubungi layanan pembaruan kami untuk menanyakan apakah ada pembaruan, dan mengunduhnya jika ada. Seperti permintaan internet pada umumnya, hal ini menampakkan alamat IP Anda kepada server, dan permintaan tersebut menyertakan versi aplikasi, platform, dan detail pembaruan. Tidak ada foto, video, atau informasi tentangnya yang disertakan. Pembaruan tidak pernah mengubah izin yang dimiliki aplikasi.
 
 ### Laporan dan pesan yang Anda pilih untuk dikirim
 
@@ -73,7 +77,7 @@ Aplikasi memiliki tautan "Laporkan masalah" dan "Hubungi pengembang" di Pengatur
 
 ### Berbagi
 
-Jika Anda menggunakan Bagikan pada sebuah foto, aplikasi menyerahkannya ke lembar berbagi iOS, dan foto itu pergi ke mana pun yang Anda pilih. Aplikasi itu sendiri tidak mengirimkannya ke mana pun.
+Jika Anda menggunakan Bagikan pada sebuah foto atau video, aplikasi menyerahkannya ke lembar berbagi iOS, dan item itu pergi ke mana pun yang Anda pilih. Aplikasi itu sendiri tidak mengirimkannya ke mana pun.
 
 ### Tautan
 
@@ -83,18 +87,19 @@ Tautan Kebijakan Privasi dan Dukungan di Pengaturan membuka halaman web di brows
 
 - Kami tidak memiliki akun pengguna.
 - Kami tidak menjual informasi Anda.
-- Kami tidak membagikan isi foto Anda kepada siapa pun.
+- Kami tidak membagikan isi foto atau video Anda kepada siapa pun.
 - Kami tidak melacak Anda di aplikasi dan situs web perusahaan lain kecuali Anda mengizinkannya saat aplikasi bertanya (lihat Periklanan di atas).
-- Kami tidak mengumpulkan nama Anda, kontak, lokasi tepat, atau isi foto Anda.
+- Kami tidak mengumpulkan nama Anda, kontak, lokasi tepat, atau isi foto atau video Anda.
 
 ## Pilihan dan kendali Anda
 
 - **Akses foto:** ubah atau cabut di Pengaturan iOS > No More HDR > Foto.
-- **Hapus data pemindaian:** di aplikasi, buka Pengaturan > Cache. "Hapus cache pemindaian" menghapus indeks pemindaian dan memeriksa ulang pustaka Anda. "Hapus cache aplikasi" juga menghapus salinan privat aplikasi yang belum disimpan ke pustaka Anda dan melupakan foto mana yang ditandai sebagai Diperbaiki. Foto yang sudah Anda simpan ke pustaka Anda tidak dihapus.
-- **Foto yang diimpor:** Pengaturan > Foto yang diimpor > "Keluarkan semua foto yang diimpor" menghapus salinan yang disimpan di dalam aplikasi. Pustaka foto Anda tidak berubah.
-- **Hapus semuanya:** menghapus aplikasi akan menghapus semua data yang disimpannya di perangkat Anda. Salinan yang Anda simpan ke pustaka foto Anda adalah foto Anda dan tetap di sana sampai Anda menghapusnya.
+- **Hapus data pemindaian:** di aplikasi, buka Pengaturan > Cache. "Hapus cache pemindaian" menghapus indeks pemindaian dan memeriksa ulang pustaka Anda. "Hapus cache aplikasi" juga menghapus salinan privat aplikasi yang belum disimpan ke pustaka Anda dan melupakan item mana yang ditandai sebagai Diperbaiki. Item yang sudah Anda simpan ke pustaka Anda tidak dihapus.
+- **Foto dan video yang diimpor:** Pengaturan > Foto dan video yang diimpor > "Keluarkan semua item yang diimpor" menghapus salinan yang disimpan di dalam aplikasi. Pustaka foto Anda tidak berubah.
+- **Hapus semuanya:** menghapus aplikasi akan menghapus semua data yang disimpannya di perangkat Anda. Salinan yang Anda simpan ke pustaka foto Anda adalah milik Anda dan tetap di sana sampai Anda menghapusnya.
 - **Analitik:** Anda dapat menghentikan aplikasi membagikan pengenal iklan kapan saja di Pengaturan iOS > Privasi & Keamanan > Pelacakan. Jika Anda ingin data analitik Anda dihapus, hubungi kami di [airisu-dev@gmail.com](mailto:airisu-dev@gmail.com) dengan detail yang kami perlukan untuk menemukannya.
 - **Iklan dan pelacakan:** ubah pilihan Anda di Pengaturan iOS > Privasi & Keamanan > Pelacakan, atau matikan iklan yang dipersonalisasi di sana. Setel ulang pengenal iklan Anda di tempat yang sama.
+- **Pengingat:** matikan di Pengaturan > Pengingat, atau matikan notifikasi di Pengaturan iOS > No More HDR > Notifikasi.
 - **Data kinerja:** karena datanya anonim dan tidak terkait dengan Anda, kami tidak dapat mencari atau menghapus catatan milik orang tertentu. Jika Anda memiliki pertanyaan, hubungi kami di [airisu-dev@gmail.com](mailto:airisu-dev@gmail.com).
 
 ## Anak-anak

@@ -10,6 +10,6 @@ permalink: /
 
 <h2 class="project-name">No More HDR</h2>
 
-<p class="project-description">Fotos capturadas fazem o seu celular brilhar demais ao visualizá-las ou publicá-las. É o HDR oculto: brilho extra guardado dentro da foto. O No More HDR encontra essas fotos e as transforma em cópias SDR normais.</p>
+<p class="project-description">Fotos e vídeos capturados fazem o seu celular brilhar demais ao visualizá-los ou publicá-los. É o HDR oculto: brilho extra guardado dentro do arquivo. O No More HDR encontra essas fotos e esses vídeos e os transforma em cópias SDR normais.</p>
 
 <a class="project-link" href="/no-more-hdr/">Saiba mais sobre o No More HDR</a>

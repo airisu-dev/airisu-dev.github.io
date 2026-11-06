@@ -5,29 +5,33 @@ permalink: /no-more-hdr/privacy/
 lang: fr
 ---
 
-Date d'entrée en vigueur : 4 octobre 2026
+Date d'entrée en vigueur : 6 novembre 2026
 
-No More HDR (« l'app ») est développée par airisu.dev (« nous »). L'app repère les photos HDR de votre photothèque et en crée des copies en plage standard (SDR). Cette politique explique ce que l'app fait de vos informations.
+No More HDR (« l'app ») est développée par airisu.dev (« nous »). L'app repère les photos et vidéos HDR de votre photothèque et en crée des copies en plage standard (SDR). Cette politique explique ce que l'app fait de vos informations.
 
-**En bref :** vos photos sont lues et traitées sur votre appareil et ne sont jamais envoyées par nous. Nous n'avons pas de comptes. L'app affiche des publicités, fournies par un partenaire publicitaire tiers et qui impliquent les données décrites ci-dessous. Elle utilise aussi Google Firebase Analytics pour comprendre comment l'app est utilisée, envoie une petite quantité de données de performance anonymes et recherche les mises à jour de l'app.
+**En bref :** vos photos et vidéos sont lues et traitées sur votre appareil et ne sont jamais envoyées par nous. Nous n'avons pas de comptes. L'app affiche des publicités, fournies par un partenaire publicitaire tiers et qui impliquent les données décrites ci-dessous. Elle utilise aussi Google Firebase Analytics pour comprendre comment l'app est utilisée, envoie une petite quantité de données de performance anonymes et recherche les mises à jour de l'app.
 
-## Vos photos
+## Vos photos et vidéos
 
-- **Les photos restent sur votre appareil.** L'app lit vos photos uniquement pour vérifier si elles contiennent des données HDR et pour créer des copies SDR. Cela se passe sur votre appareil. Nous ne téléversons pas vos photos, ne les copions pas sur un serveur et ne les regardons pas, et nous n'avons aucun serveur qui les reçoive.
-- **iCloud.** Si une photo est stockée dans iCloud plutôt que sur votre appareil, l'app peut demander au système de la télécharger afin de la vérifier. Ce téléchargement est effectué par le système Photos d'Apple, entre votre appareil et votre compte iCloud. Il ne nous est pas transmis.
-- **Autorisation d'accès à la photothèque.** L'app demande l'accès à votre photothèque. Elle utilise l'accès en lecture pour trouver les photos HDR et l'accès en écriture pour enregistrer les copies SDR que vous créez. Vous pouvez choisir « Accès limité » et ne donner à l'app que les photos que vous sélectionnez ; l'app ne travaille alors qu'avec ces photos. Vous pouvez modifier ce choix à tout moment dans l'app Réglages d'iOS, sous No More HDR > Photos. L'app vous permet aussi d'importer des photos une à une avec le sélecteur de photos du système au lieu d'accorder l'accès à la photothèque ; seules les photos que vous choisissez sont alors disponibles pour l'app.
-- **Vos originaux.** L'app ne modifie pas vos photos originales. Elle ajoute de nouvelles copies SDR. Un original n'est supprimé que si vous le choisissez, et iOS vous demande de confirmer.
+- **Les photos et vidéos restent sur votre appareil.** L'app lit vos photos et vidéos uniquement pour vérifier si elles contiennent des données HDR et pour créer des copies SDR. Cela se passe sur votre appareil, y compris la conversion des vidéos. Nous ne téléversons pas vos photos ni vos vidéos, ne les copions pas sur un serveur et ne les regardons pas, et nous n'avons aucun serveur qui les reçoive.
+- **iCloud.** Si une photo ou une vidéo est stockée dans iCloud plutôt que sur votre appareil, l'app peut demander au système de la télécharger afin de la vérifier. Ce téléchargement est effectué par le système Photos d'Apple, entre votre appareil et votre compte iCloud. Il ne nous est pas transmis.
+- **Autorisation d'accès à la photothèque.** L'app demande l'accès à votre photothèque. Elle utilise l'accès en lecture pour trouver les photos et vidéos HDR et l'accès en écriture pour enregistrer les copies SDR que vous créez. Vous pouvez choisir « Accès limité » et ne donner à l'app que les photos et vidéos que vous sélectionnez ; l'app ne travaille alors qu'avec ces éléments. Vous pouvez modifier ce choix à tout moment dans l'app Réglages d'iOS, sous No More HDR > Photos. L'app vous permet aussi d'importer des photos et vidéos une à une avec le sélecteur de photos du système au lieu d'accorder l'accès à la photothèque ; seuls les éléments que vous choisissez sont alors disponibles pour l'app.
+- **Vos originaux.** L'app ne modifie pas vos photos ni vos vidéos originales. Elle ajoute de nouvelles copies SDR. Un original n'est supprimé que si vous le choisissez, et iOS vous demande de confirmer.
 
 ## Ce que l'app stocke sur votre appareil
 
 L'app conserve les éléments suivants uniquement sur votre appareil, dans son propre espace de stockage :
 
-- **Un index d'analyse (cache).** Pour chaque photo vérifiée par l'app, un enregistrement de son identifiant de photothèque, de sa date de modification, de la présence ou non de HDR et de la date de vérification. Elle conserve aussi la liste de vos albums (identifiant, titre et nombre de photos) et les photos qui en font partie, afin de pouvoir afficher le nombre de photos HDR par album. Cet index ne contient aucun contenu d'image.
-- **Un registre des copies créées par l'app** (copies « Corrigées ») : quelle photo est une copie et de quelle photo elle provient.
-- **Des copies privées à l'app.** Les copies que vous créez peuvent être conservées dans l'app jusqu'à ce que vous choisissiez de les enregistrer dans votre photothèque. Les photos que vous importez avec le sélecteur sont aussi copiées dans l'espace de stockage de l'app, avec leur nom de fichier, leur taille et une empreinte (hash) servant à éviter d'importer deux fois la même photo.
-- **Des réglages et de petites préférences**, comme la langue choisie, les options d'enregistrement et le fait d'avoir vu l'introduction ou non.
+- **Un index d'analyse (cache).** Pour chaque photo ou vidéo vérifiée par l'app, un enregistrement de son identifiant de photothèque, de sa date de modification, de la présence ou non de HDR et de la date de vérification. Elle conserve aussi la liste de vos albums (identifiant, titre et nombre d'éléments) et les éléments qui en font partie, afin de pouvoir afficher le nombre de photos HDR par album. Cet index ne contient aucun contenu d'image.
+- **Un registre des copies créées par l'app** (copies « Corrigées ») : quel élément est une copie et de quel élément elle provient.
+- **Des copies privées à l'app.** Les copies que vous créez peuvent être conservées dans l'app jusqu'à ce que vous choisissiez de les enregistrer dans votre photothèque. Les photos et vidéos que vous importez avec le sélecteur sont aussi copiées dans l'espace de stockage de l'app, avec leur nom de fichier, leur taille et une empreinte (hash) servant à éviter d'importer deux fois le même élément.
+- **Des réglages et de petites préférences**, comme la langue choisie, les options d'enregistrement, la qualité vidéo, l'heure de votre rappel et le fait d'avoir vu l'introduction ou non.
 
 Rien de tout cela ne nous est envoyé. Tout est supprimé lorsque vous désinstallez l'app.
+
+## Notifications
+
+Si vous activez le rappel dans Réglages > Rappel, l'app demande à iOS l'autorisation d'afficher des notifications. Le rappel est programmé sur votre appareil et affiché par iOS à l'heure que vous choisissez. Nous n'envoyons pas de notifications push, et l'app n'a aucun serveur qui pourrait le faire. Le rappel ne contient aucune information sur vos photos ou vos vidéos. Désactivez-le dans Réglages > Rappel, ou désactivez les notifications de l'app dans Réglages iOS > No More HDR > Notifications.
 
 ## Informations envoyées hors de votre appareil
 
@@ -47,7 +51,7 @@ Les publicités peuvent être personnalisées si vous autorisez le suivi, et ne 
 L'app utilise Google Firebase Analytics, fourni par Google, pour nous aider à comprendre quelles fonctionnalités sont utilisées et comment l'app se comporte, afin de l'améliorer. Firebase Analytics peut collecter :
 
 - un identifiant d'instance de l'app généré pour cette installation, ainsi que l'identifiant de fournisseur de votre appareil (IDFV) ;
-- des événements sur la manière dont vous utilisez l'app (par exemple, les écrans ouverts et les fonctionnalités utilisées). Nous n'envoyons ni photos, ni noms de photos, ni rien de ce qui se trouve à l'intérieur de vos photos ;
+- des événements sur la manière dont vous utilisez l'app (par exemple, les écrans ouverts et les fonctionnalités utilisées). Nous n'envoyons ni photos, ni vidéos, ni noms de fichiers, ni rien de ce qui se trouve à l'intérieur de vos photos ou de vos vidéos ;
 - des informations sur l'appareil et l'app, comme le modèle, le système d'exploitation et sa version, la langue, la version de l'app et la localisation approximative déduite de votre adresse IP (pas la localisation précise) ;
 - si vous autorisez le suivi lorsque l'app vous le demande, votre identifiant publicitaire (IDFA).
 
@@ -65,7 +69,7 @@ Cet identifiant n'est ni votre identifiant Apple, ni votre identifiant publicita
 
 ### Recherche de mises à jour
 
-L'app peut recevoir de petites mises à jour de son code à distance, ce qui nous permet de corriger des bogues sans nouvelle publication sur l'App Store. Au démarrage, l'app contacte notre service de mise à jour pour savoir si une mise à jour est disponible et la télécharge le cas échéant. Comme toute requête internet, cela révèle votre adresse IP au serveur, et la requête comprend la version de l'app, la plateforme et des détails sur la mise à jour. Aucune photo ni information sur les photos n'est incluse. Les mises à jour ne modifient jamais les autorisations dont l'app dispose.
+L'app peut recevoir de petites mises à jour de son code à distance, ce qui nous permet de corriger des bogues sans nouvelle publication sur l'App Store. Au démarrage, l'app contacte notre service de mise à jour pour savoir si une mise à jour est disponible et la télécharge le cas échéant. Comme toute requête internet, cela révèle votre adresse IP au serveur, et la requête comprend la version de l'app, la plateforme et des détails sur la mise à jour. Aucune photo, aucune vidéo ni information à leur sujet n'est incluse. Les mises à jour ne modifient jamais les autorisations dont l'app dispose.
 
 ### Signalements et messages que vous choisissez d'envoyer
 
@@ -73,7 +77,7 @@ L'app propose dans les Réglages les liens « Signaler un problème » et « Con
 
 ### Partage
 
-Si vous utilisez Partager sur une photo, l'app la transmet à la feuille de partage d'iOS, et la photo va là où vous choisissez de l'envoyer. L'app elle-même ne l'envoie nulle part.
+Si vous utilisez Partager sur une photo ou une vidéo, l'app la transmet à la feuille de partage d'iOS, et elle va là où vous choisissez de l'envoyer. L'app elle-même ne l'envoie nulle part.
 
 ### Liens
 
@@ -83,18 +87,19 @@ Les liens Politique de confidentialité et Assistance dans les Réglages ouvrent
 
 - Nous n'avons pas de comptes utilisateur.
 - Nous ne vendons pas vos informations.
-- Nous ne partageons le contenu de vos photos avec personne.
+- Nous ne partageons le contenu de vos photos ou de vos vidéos avec personne.
 - Nous ne vous suivons pas dans les apps et sites web d'autres entreprises, sauf si vous l'autorisez lorsque l'app vous le demande (voir Publicité ci-dessus).
-- Nous ne collectons ni votre nom, ni vos contacts, ni votre localisation précise, ni le contenu de vos photos.
+- Nous ne collectons ni votre nom, ni vos contacts, ni votre localisation précise, ni le contenu de vos photos ou de vos vidéos.
 
 ## Vos choix et votre contrôle
 
 - **Accès aux photos :** modifiez-le ou révoquez-le dans Réglages iOS > No More HDR > Photos.
-- **Effacer les données d'analyse :** dans l'app, allez dans Réglages > Cache. « Vider le cache d’analyse » supprime l'index d'analyse et revérifie votre photothèque. « Vider le cache de l’app » supprime aussi les copies privées à l'app non encore enregistrées dans votre photothèque et oublie quelles photos sont marquées comme Corrigées. Les photos que vous avez déjà enregistrées dans votre photothèque ne sont pas supprimées.
-- **Photos importées :** Réglages > Photos importées > « Retirer toutes les photos importées » supprime les copies conservées dans l'app. Votre photothèque n'est pas modifiée.
-- **Tout supprimer :** désinstaller l'app supprime toutes les données qu'elle conserve sur votre appareil. Les copies que vous avez enregistrées dans votre photothèque sont vos photos et y restent jusqu'à ce que vous les supprimiez.
+- **Effacer les données d'analyse :** dans l'app, allez dans Réglages > Cache. « Vider le cache d’analyse » supprime l'index d'analyse et revérifie votre photothèque. « Vider le cache de l’app » supprime aussi les copies privées à l'app non encore enregistrées dans votre photothèque et oublie quels éléments sont marqués comme Corrigés. Les éléments que vous avez déjà enregistrés dans votre photothèque ne sont pas supprimées.
+- **Photos et vidéos importées :** Réglages > Photos et vidéos importées > « Retirer tous les éléments importés » supprime les copies conservées dans l'app. Votre photothèque n'est pas modifiée.
+- **Tout supprimer :** désinstaller l'app supprime toutes les données qu'elle conserve sur votre appareil. Les copies que vous avez enregistrées dans votre photothèque vous appartiennent et y restent jusqu'à ce que vous les supprimiez.
 - **Analyses :** vous pouvez à tout moment empêcher l'app de partager l'identifiant publicitaire dans Réglages iOS > Confidentialité et sécurité > Suivi. Si vous souhaitez que vos données d'analyse soient supprimées, contactez-nous à [airisu-dev@gmail.com](mailto:airisu-dev@gmail.com) en indiquant les informations dont nous avons besoin pour les retrouver.
 - **Publicités et suivi :** modifiez votre choix dans Réglages iOS > Confidentialité et sécurité > Suivi, ou désactivez-y les publicités personnalisées. Réinitialisez votre identifiant publicitaire au même endroit.
+- **Rappel :** désactivez-le dans Réglages > Rappel, ou désactivez les notifications dans Réglages iOS > No More HDR > Notifications.
 - **Données de performance :** comme les données sont anonymes et non liées à vous, nous ne pouvons ni retrouver ni supprimer les enregistrements d'une personne en particulier. Si vous avez des questions, contactez-nous à [airisu-dev@gmail.com](mailto:airisu-dev@gmail.com).
 
 ## Enfants

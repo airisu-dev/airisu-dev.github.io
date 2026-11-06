@@ -10,6 +10,6 @@ permalink: /
 
 <h2 class="project-name">No More HDR</h2>
 
-<p class="project-description">Captured photos making your phone glow too bright when viewing or posting them. That is hidden HDR: extra brightness stored inside the photo. No More HDR finds those photos and turns them into normal copies.</p>
+<p class="project-description">Captured photos and videos make your phone glow too bright when viewing or posting them. That is hidden HDR: extra brightness stored inside the file. No More HDR finds those photos and videos and turns them into normal copies.</p>
 
 <a class="project-link" href="/no-more-hdr/">Read about No More HDR</a>

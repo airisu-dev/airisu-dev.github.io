@@ -23,9 +23,8 @@ Static-export restrictions are therefore only enforced by `bun run build`.
 
 `scripts/postbuild.mjs` then writes into `out/`:
 
-- `/<app>/report/` and `/<lang>/<app>/report/`: instant redirects to the Tally problem-report
-  form, from `scripts/templates/<app>-report.html`.
-- `sitemap.xml`: every page in every language, with hreflang alternates.
+- `sitemap.xml`: every page in every language, with hreflang alternates (except the
+  noindex `/<app>/report/` pages).
 - It also asserts that `out/.nojekyll` exists.
 
 `bun run check` fails if any URL the old Jekyll site served is missing from `out/` (the list
@@ -44,7 +43,7 @@ lib/site.ts          site URL, app list               (also read by scripts/)
 content/home/<lang>.mdx                 home page intro and app cards
 content/language/<lang>.mdx             language picker page
 content/<app>/support/<lang>.mdx        /<app>/
-content/<app>/privacy/<lang>.mdx        /<app>/privacy/
+content/<app>/privacy/<lang>.mdx        /<app>/privacy/ (body only; the title is built in code)
 public/              copied as-is (app-ads.txt, robots.txt, .nojekyll)
 scripts/             build, postbuild, checks, one-off Jekyll -> MDX converter
 ```
@@ -58,14 +57,14 @@ Language codes are case-sensitive in URLs (`/pt-BR/`, `/zh-Hans/`, `/zh-Hant/`).
 2. Add `content/<section>/<code>.mdx` for every section above (copy `en.mdx` and translate).
 3. `bun run build && bun run check && bun run check:mdx`.
 
-Pages, report redirects and the sitemap pick the new language up automatically.
+Pages, report pages and the sitemap pick the new language up automatically.
 
 ## Adding a page
 
 - **New app:** add its id to `apps` in `lib/site.ts`, add `content/<app>/support/*.mdx` and
   `content/<app>/privacy/*.mdx` for all languages, an English route under `app/(en)/<app>/`
-  (copy an existing app's), its icon/card in `components/` and `content/home/*.mdx`, and a
-  `scripts/templates/<app>-report.html` (postbuild fails without one).
+  (copy an existing app's), its icon/card in `components/` and `content/home/*.mdx`, and its Tally
+  form id (`reportFormId` in `appInfo`) for `/<app>/report/`.
 - **Other page:** add an English route in `app/(en)/`, the matching route in
   `app/(i18n)/[lang]/`, and its `content/<section>/<lang>.mdx` files.
 

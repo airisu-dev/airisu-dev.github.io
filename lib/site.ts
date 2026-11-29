@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { defaultLang, languages, localizePath, type Lang } from "@/lib/languages";
+import { strings } from "@/lib/strings";
 
 export const SITE_URL = "https://airisu-dev.github.io";
 export const SITE_NAME = "airisu.dev";
@@ -12,12 +13,29 @@ export type AppInfo = {
   name: string;
   /** App Store listing; omitted while the app is not released. */
   appStoreUrl?: string;
+  /** Tally form behind /<app>/report/ (the id in tally.so/r/<id>). */
+  reportFormId: string;
 };
 
 export const appInfo: Record<AppId, AppInfo> = {
-  "no-more-hdr": { name: "No More HDR", appStoreUrl: "https://apps.apple.com/app/id6820140283" },
-  micmate: { name: "MicMate" },
+  "no-more-hdr": { name: "No More HDR", appStoreUrl: "https://apps.apple.com/app/id6820140283", reportFormId: "KYqpBg" },
+  micmate: { name: "MicMate", reportFormId: "0VOaXy" },
 };
+
+/** The report form as a standalone page on tally.so. */
+export function reportFormUrl(app: AppId): string {
+  return `https://tally.so/r/${appInfo[app].reportFormId}`;
+}
+
+/** The report form for an <iframe>, styled to blend into the page; dynamicHeight needs Tally's embed.js. */
+export function reportEmbedUrl(app: AppId): string {
+  return `https://tally.so/embed/${appInfo[app].reportFormId}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1`;
+}
+
+/** "MicMate: Privacy Policy", "MicMate : Politique de confidentialité", "MicMate：隐私政策". */
+export function appTitle(app: AppId, label: string, lang: Lang): string {
+  return appInfo[app].name + strings[lang].sep + label;
+}
 
 export function isApp(value: string): value is AppId {
   return (apps as readonly string[]).includes(value);
@@ -34,8 +52,10 @@ export function pageMetadata(opts: {
   path: string;
   title: string;
   description?: string;
+  /** Keep the page out of search results (it is also left out of sitemap.xml). */
+  noindex?: boolean;
 }): Metadata {
-  const { lang, path, title, description } = opts;
+  const { lang, path, title, description, noindex } = opts;
   const url = absoluteUrl(path, lang);
   const alternates: Record<string, string> = {};
   for (const l of languages) alternates[l] = absoluteUrl(path, l);
@@ -44,6 +64,7 @@ export function pageMetadata(opts: {
   return {
     title,
     description,
+    ...(noindex && { robots: { index: false } }),
     alternates: { canonical: url, languages: alternates },
     openGraph: {
       siteName: SITE_NAME,

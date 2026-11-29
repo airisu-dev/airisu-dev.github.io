@@ -1,8 +1,8 @@
-// Runs after `next build` on out/: report redirect pages, sitemap.xml, .nojekyll.
+// Runs after `next build` on out/: sitemap.xml (without the noindex /report/ pages), .nojekyll check.
 // Usage: bun scripts/postbuild.mjs
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, OUT, SITE_URL, DEFAULT_LANG, LANGS, APPS, localizePath, walk, urlPathOf } from './site.mjs';
+import { OUT, SITE_URL, DEFAULT_LANG, LANGS, localizePath, walk, urlPathOf } from './site.mjs';
 
 if (!fs.existsSync(path.join(OUT, 'index.html'))) {
   console.error('postbuild: out/index.html not found - run `next build` first.');
@@ -15,27 +15,8 @@ const write = (rel, text) => {
   fs.writeFileSync(abs, text, 'utf8');
 };
 
-// ---------- Report redirects: /<lang>/<app>/report/ -> Tally form ----------
-// The old Jekyll site rendered these (layout: null, no lang) once per language via Polyglot.
-let reports = 0;
-for (const app of APPS) {
-  const tplFile = path.join(ROOT, 'scripts', 'templates', `${app}-report.html`);
-  const tpl = fs.readFileSync(tplFile, 'utf8').replace(/\r\n?/g, '\n');
-  const supportHref = `href="/${app}/"`;
-  if (!tpl.includes('<html lang="en">') || !tpl.includes(supportHref)) {
-    throw new Error(`postbuild: ${path.relative(ROOT, tplFile)} lacks <html lang="en"> or ${supportHref}`);
-  }
-  for (const lang of LANGS) {
-    const html = tpl
-      .replace('<html lang="en">', `<html lang="${lang}">`)
-      .split(supportHref)
-      .join(`href="${localizePath(`/${app}/`, lang)}"`);
-    write(`${localizePath(`/${app}/report/`, lang).slice(1)}index.html`, html);
-    reports++;
-  }
-}
-
 // ---------- sitemap.xml ----------
+// /report/ pages are noindex (an embedded Tally form), so they stay out of the sitemap.
 const EXCLUDE = [/^\/404\//, /^\/_not-found\//, /\/report\/$/];
 const pages = walk(OUT)
   .filter((f) => path.basename(f) === 'index.html')
@@ -71,5 +52,5 @@ if (!fs.existsSync(path.join(OUT, '.nojekyll'))) {
 }
 
 console.log(
-  `postbuild: ${reports} report redirects, sitemap.xml with ${entries.length} URLs (${bases.length} pages x languages), .nojekyll present.`,
+  `postbuild: sitemap.xml with ${entries.length} URLs (${bases.length} pages x languages), .nojekyll present.`,
 );

@@ -4,7 +4,7 @@ import { strings } from "@/lib/strings";
 import { GlobeIcon } from "@/components/icons";
 
 /** Which app page is showing; app pages get Home / Privacy Policy / Report a problem links. */
-export type AppNav = { app: AppId; current: "home" | "privacy" };
+export type AppNav = { app: AppId; current: "home" | "privacy" | "report" };
 
 export function SiteHeader({ lang, appNav }: { lang: Lang; appNav?: AppNav }) {
   return (

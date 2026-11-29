@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { languageCaptions, languageNames, languages, localizePath, type Lang } from "@/lib/languages";
 import { readEntry } from "@/lib/content";
 import { pageMetadata } from "@/lib/site";
-import { rememberLanguageScript } from "@/lib/language-script";
+import { languagePickerScript } from "@/lib/language-script";
 import { ArrowIcon } from "@/components/icons";
 import { PageFrame } from "@/components/SiteShell";
 
@@ -28,6 +28,7 @@ export function LanguagePage({ lang }: { lang: Lang }) {
           lang={lang}
           data-lang={lang}
           aria-current="true"
+          suppressHydrationWarning
           className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-[20px] bg-night px-6 py-6 text-white no-underline hover:text-white sm:px-8 sm:py-7"
         >
           <span className="min-w-0 font-display text-[32px] leading-tight font-semibold wrap-break-word">
@@ -47,6 +48,7 @@ export function LanguagePage({ lang }: { lang: Lang }) {
               lang={l}
               hrefLang={l}
               data-lang={l}
+              suppressHydrationWarning
               className="flex min-h-11 min-w-0 flex-col gap-1.5 rounded-2xl border border-line bg-surface px-6 py-5 text-ink no-underline hover:border-amber hover:text-amber-ink"
             >
               <span className="text-[19px] font-semibold wrap-break-word">{languageNames[l]}</span>
@@ -54,7 +56,8 @@ export function LanguagePage({ lang }: { lang: Lang }) {
             </a>
           ))}
         </div>
-        <script dangerouslySetInnerHTML={{ __html: rememberLanguageScript }} />
+        {/* languagePickerScript repoints these links at ?next before hydration. */}
+        <script dangerouslySetInnerHTML={{ __html: languagePickerScript }} />
       </div>
     </PageFrame>
   );

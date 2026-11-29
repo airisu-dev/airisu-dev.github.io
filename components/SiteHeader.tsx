@@ -1,4 +1,5 @@
 import { languageNames, localizePath, type Lang } from "@/lib/languages";
+import { languageLinkScript } from "@/lib/language-script";
 import { appInfo, SITE_NAME, type AppId } from "@/lib/site";
 import { strings } from "@/lib/strings";
 import { GlobeIcon } from "@/components/icons";
@@ -17,13 +18,17 @@ export function SiteHeader({ lang, appNav }: { lang: Lang; appNav?: AppNav }) {
           {SITE_NAME}
         </a>
         {appNav && <AppLinks lang={lang} {...appNav} />}
+        {/* languageLinkScript adds ?next=<this page> to the href before hydration. */}
         <a
           href={localizePath("/language/", lang)}
+          data-language-link=""
+          suppressHydrationWarning
           className="order-2 flex min-h-10 min-w-0 items-center gap-2 rounded-[10px] border border-line bg-surface px-3 text-[14px] font-medium sm:min-h-11 sm:px-3.5 sm:text-[15px] text-ink no-underline hover:text-amber-ink lg:order-3"
         >
           <GlobeIcon />
           <span className="truncate">{languageNames[lang]}</span>
         </a>
+        <script dangerouslySetInnerHTML={{ __html: languageLinkScript }} />
       </div>
     </header>
   );

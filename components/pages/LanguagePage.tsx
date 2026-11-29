@@ -19,7 +19,7 @@ export function LanguagePage({ lang }: { lang: Lang }) {
   return (
     <PageFrame lang={lang}>
       <div className="mx-auto max-w-[1080px] px-4 pt-14 pb-24 sm:px-6 sm:pt-[88px] sm:pb-[120px]">
-        <h1 className="m-0 mb-10 font-display text-[clamp(30px,8vw,56px)] leading-[1.05] font-semibold tracking-[-0.03em] wrap-break-word sm:mb-12">
+        <h1 className="m-0 mb-10 font-display text-[clamp(24px,6.4vw,45px)] leading-[1.05] font-semibold tracking-[-0.03em] wrap-break-word sm:mb-12">
           {data.title}
         </h1>
   

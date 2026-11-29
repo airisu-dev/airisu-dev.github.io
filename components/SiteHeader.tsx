@@ -14,7 +14,6 @@ export function SiteHeader({ lang, appNav }: { lang: Lang; appNav?: AppNav }) {
           href={localizePath("/", lang)}
           className="order-1 flex h-13 flex-none items-center gap-2.5 font-display text-lg sm:h-16 font-semibold text-ink no-underline hover:text-amber-ink"
         >
-          <span aria-hidden="true" className="size-3.5 flex-none rounded-full bg-amber shadow-[0_0_0_4px_var(--color-amber-soft)]" />
           {SITE_NAME}
         </a>
         {appNav && <AppLinks lang={lang} {...appNav} />}

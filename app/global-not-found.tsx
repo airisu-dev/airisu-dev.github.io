@@ -13,7 +13,6 @@ export default function GlobalNotFound() {
         <main className="text-center">
           <p className="m-0 font-display text-[clamp(56px,12vw,120px)] leading-none font-semibold tracking-[-0.03em]">404</p>
           <a href="/" className="mt-6 inline-flex items-center gap-2.5 font-display text-lg font-semibold text-ink hover:text-amber-ink">
-            <span aria-hidden="true" className="size-3.5 rounded-full bg-amber shadow-[0_0_0_4px_var(--color-amber-soft)]" />
             {SITE_NAME}
           </a>
         </main>

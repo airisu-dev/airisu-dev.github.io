@@ -36,7 +36,7 @@ export function PageHero({
           </div>
         )}
         <div className="flex min-w-0 flex-col gap-4">
-          <h1 className="m-0 font-display text-[clamp(30px,8vw,56px)] leading-[1.05] font-semibold tracking-[-0.03em] wrap-break-word hyphens-auto">
+          <h1 className="m-0 font-display text-[clamp(24px,6.4vw,45px)] leading-[1.05] font-semibold tracking-[-0.03em] wrap-break-word hyphens-auto">
             {title}
           </h1>
           {lede && <p className="m-0 max-w-[640px] text-lg leading-[1.6] text-night-text">{lede}</p>}

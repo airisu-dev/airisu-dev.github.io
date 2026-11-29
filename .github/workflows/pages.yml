@@ -1,4 +1,4 @@
-name: Build and deploy Jekyll site
+name: Build and deploy site
 
 on:
   push:
@@ -20,22 +20,26 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
-      - name: Setup Ruby
-        uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.3'
-          bundler-cache: true
+          # Full history: `bun run check` reads the old Jekyll site's URL list from git.
+          fetch-depth: 0
 
-      - name: Build with Jekyll
-        run: bundle exec jekyll build
-        env:
-          JEKYLL_ENV: production
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Build (Next.js static export)
+        run: bun run build
+
+      - name: Check URLs and links
+        run: bun run check
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./_site
+          path: ./out
 
   deploy:
     needs: build

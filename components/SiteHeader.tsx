@@ -12,7 +12,7 @@ export function SiteHeader({ lang, appNav }: { lang: Lang; appNav?: AppNav }) {
       <div className="mx-auto flex max-w-[1080px] flex-wrap items-center justify-between gap-x-4 px-4 sm:px-6 lg:flex-nowrap">
         <a
           href={localizePath("/", lang)}
-          className="order-1 flex h-16 flex-none items-center gap-2.5 font-display text-lg font-semibold text-ink no-underline hover:text-amber-ink"
+          className="order-1 flex h-13 flex-none items-center gap-2.5 font-display text-lg sm:h-16 font-semibold text-ink no-underline hover:text-amber-ink"
         >
           <span aria-hidden="true" className="size-3.5 flex-none rounded-full bg-amber shadow-[0_0_0_4px_var(--color-amber-soft)]" />
           {SITE_NAME}
@@ -20,7 +20,7 @@ export function SiteHeader({ lang, appNav }: { lang: Lang; appNav?: AppNav }) {
         {appNav && <AppLinks lang={lang} {...appNav} />}
         <a
           href={localizePath("/language/", lang)}
-          className="order-2 flex min-h-11 min-w-0 items-center gap-2 rounded-[10px] border border-line bg-surface px-3.5 text-[15px] font-medium text-ink no-underline hover:text-amber-ink lg:order-3"
+          className="order-2 flex min-h-10 min-w-0 items-center gap-2 rounded-[10px] border border-line bg-surface px-3 text-[14px] font-medium sm:min-h-11 sm:px-3.5 sm:text-[15px] text-ink no-underline hover:text-amber-ink lg:order-3"
         >
           <GlobeIcon />
           <span className="truncate">{languageNames[lang]}</span>

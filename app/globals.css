@@ -22,7 +22,8 @@
 }
 
 /* Sticky header: in-page anchors (#how-to-report-a-problem) land below it.
-   64px row + 1px border; app pages below lg add a 44px + 1px row of app links. */
+   64px row (52px below sm) + 1px border; app pages below lg add a row of app links
+   (44px, up to ~47px when labels wrap onto two lines, + 1px). */
 html {
   --header-height: 65px;
   scroll-padding-top: var(--header-height);
@@ -30,6 +31,14 @@ html {
 @media (max-width: 1023.98px) {
   html:has([data-app-nav]) {
     --header-height: 110px;
+  }
+}
+@media (max-width: 639.98px) {
+  html {
+    --header-height: 53px;
+  }
+  html:has([data-app-nav]) {
+    --header-height: 101px;
   }
 }
 

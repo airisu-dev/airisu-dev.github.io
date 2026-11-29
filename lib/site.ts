@@ -3,6 +3,15 @@ import { defaultLang, languages, localizePath, type Lang } from "@/lib/languages
 import { strings } from "@/lib/strings";
 
 export const SITE_URL = "https://airisu-dev.github.io";
+
+/** Favicon set in public/ (amber tile, Space Grotesk "a"), linked from every root layout. */
+export const SITE_ICONS = {
+  icon: [
+    { url: "/favicon.ico", sizes: "32x32" },
+    { url: "/icon.svg", type: "image/svg+xml" },
+  ],
+  apple: { url: "/apple-touch-icon.png", sizes: "180x180" },
+};
 export const SITE_NAME = "airisu.dev";
 export const CONTACT_EMAIL = "airisu-dev@gmail.com";
 

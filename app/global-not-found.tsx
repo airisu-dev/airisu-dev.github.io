@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { inter, spaceGrotesk } from "@/lib/fonts";
-import { SITE_NAME } from "@/lib/site";
+import { SITE_ICONS, SITE_NAME } from "@/lib/site";
 
-export const metadata: Metadata = { title: `404 · ${SITE_NAME}` };
+export const metadata: Metadata = { title: `404 · ${SITE_NAME}`, icons: SITE_ICONS };
 
 /** 404 for unmatched URLs (needed because the app has two root layouts). */
 export default function GlobalNotFound() {

@@ -21,6 +21,18 @@
   --font-display: var(--font-space-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
+/* Sticky header: in-page anchors (#how-to-report-a-problem) land below it.
+   64px row + 1px border; app pages below lg add a 44px + 1px row of app links. */
+html {
+  --header-height: 65px;
+  scroll-padding-top: var(--header-height);
+}
+@media (max-width: 1023.98px) {
+  html:has([data-app-nav]) {
+    --header-height: 110px;
+  }
+}
+
 body {
   @apply bg-ground text-ink font-sans antialiased;
 }

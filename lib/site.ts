@@ -8,6 +8,17 @@ export const CONTACT_EMAIL = "airisu-dev@gmail.com";
 export const apps = ["no-more-hdr", "micmate"] as const;
 export type AppId = (typeof apps)[number];
 
+export type AppInfo = {
+  name: string;
+  /** App Store listing; omitted while the app is not released. */
+  appStoreUrl?: string;
+};
+
+export const appInfo: Record<AppId, AppInfo> = {
+  "no-more-hdr": { name: "No More HDR", appStoreUrl: "https://apps.apple.com/app/id6820140283" },
+  micmate: { name: "MicMate" },
+};
+
 export function isApp(value: string): value is AppId {
   return (apps as readonly string[]).includes(value);
 }

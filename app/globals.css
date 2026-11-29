@@ -1,0 +1,159 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/* Design tokens from the "airisu.dev redesign" Claude Design canvas. */
+@theme {
+  --color-ground: #f7f7f5;
+  --color-surface: #ffffff;
+  --color-ink: #16181d;
+  --color-muted: #4a4f59;
+  --color-subtle: #5b606b;
+  --color-line: #e4e4df;
+  --color-amber: #f2a93b;
+  --color-amber-soft: #fce9c8;
+  --color-amber-ink: #8a5200;
+  --color-night: #16181d;
+  --color-night-raised: #23262d;
+  --color-night-line: #434852;
+  --color-night-text: #c9ccd3;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-ground text-ink font-sans antialiased;
+}
+
+/* ---------- MDX content column ---------- */
+.prose-site {
+  --tw-prose-body: var(--color-muted);
+  --tw-prose-headings: var(--color-ink);
+  --tw-prose-lead: var(--color-muted);
+  --tw-prose-links: var(--color-ink);
+  --tw-prose-bold: var(--color-ink);
+  --tw-prose-counters: var(--color-amber-ink);
+  --tw-prose-bullets: var(--color-subtle);
+  --tw-prose-hr: var(--color-line);
+  --tw-prose-quotes: var(--color-ink);
+  --tw-prose-quote-borders: var(--color-amber);
+  --tw-prose-captions: var(--color-subtle);
+  --tw-prose-code: var(--color-ink);
+  --tw-prose-th-borders: var(--color-line);
+  --tw-prose-td-borders: var(--color-line);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.prose-site :is(h1, h2, h3, h4) {
+  scroll-margin-top: 24px;
+  overflow-wrap: break-word;
+}
+
+.prose-site h2 {
+  margin-top: 64px;
+  margin-bottom: 24px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+@media (min-width: 640px) {
+  .prose-site h2 {
+    font-size: 32px;
+  }
+}
+.prose-site > :first-child {
+  margin-top: 0;
+}
+
+.prose-site a {
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font-weight: 500;
+}
+.prose-site a:hover {
+  color: var(--color-amber-ink);
+}
+
+/* FAQ questions (### headings): rows separated by a top rule. */
+.prose-site h3 {
+  margin: 0;
+  padding: 20px 4px 0;
+  border-top: 1px solid var(--color-line);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.prose-site h3 + * {
+  margin-top: 12px;
+}
+.prose-site h2 + h3 {
+  margin-top: 0;
+}
+.prose-site h3 ~ p {
+  padding-inline: 4px;
+}
+.prose-site h3 ~ p:has(+ h3) {
+  margin-bottom: 20px;
+}
+
+/* Numbered steps: white cards with an amber counter badge. */
+.prose-site ol.steps {
+  counter-reset: step;
+  list-style: none;
+  margin: 24px 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.prose-site ol.steps > li {
+  counter-increment: step;
+  position: relative;
+  margin: 0;
+  padding: 20px 20px 20px 68px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 18px;
+}
+.prose-site ol.steps > li::before {
+  content: counter(step);
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  background: var(--color-amber-soft);
+  color: var(--color-amber-ink);
+  font-family: var(--font-display);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media (min-width: 640px) {
+  .prose-site ol.steps > li {
+    padding: 24px 24px 24px 76px;
+  }
+  .prose-site ol.steps > li::before {
+    left: 24px;
+    top: 24px;
+  }
+}
+.prose-site ol.steps > li::marker {
+  content: none;
+}
+.prose-site ol.steps > li > :first-child {
+  margin-top: 0;
+}
+.prose-site ol.steps > li > :last-child {
+  margin-bottom: 0;
+}
+.prose-site ol.steps ul {
+  margin: 12px 0 0;
+}

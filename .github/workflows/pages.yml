@@ -32,6 +32,10 @@ jobs:
 
       - name: Build (Next.js static export)
         run: bun run build
+        env:
+          # Public IDs from Settings → Secrets and variables → Actions → Variables.
+          NEXT_PUBLIC_GA_ID: ${{ vars.NEXT_PUBLIC_GA_ID }}
+          NEXT_PUBLIC_AMPLITUDE_KEY: ${{ vars.NEXT_PUBLIC_AMPLITUDE_KEY }}
 
       - name: Check URLs and links
         run: bun run check

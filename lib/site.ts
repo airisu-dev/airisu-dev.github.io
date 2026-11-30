@@ -13,6 +13,17 @@ export const SITE_ICONS = {
   apple: { url: "/apple-touch-icon.png", sizes: "180x180" },
 };
 export const SITE_NAME = "airisu.dev";
+
+/**
+ * Public analytics IDs, set at build time from repo Variables (see README).
+ * Unset (dev, local builds) means no analytics script is rendered.
+ */
+export const ANALYTICS = {
+  /** Firebase web app measurement ID (G-…), sent through GA4 gtag.js. */
+  gaId: process.env.NEXT_PUBLIC_GA_ID ?? "",
+  /** Amplitude project API key. */
+  amplitudeKey: process.env.NEXT_PUBLIC_AMPLITUDE_KEY ?? "",
+};
 export const CONTACT_EMAIL = "airisu-dev@gmail.com";
 
 export const apps = ["no-more-hdr", "micmate"] as const;

@@ -4,6 +4,7 @@ import { inter, spaceGrotesk } from "@/lib/fonts";
 import { redirectScript } from "@/lib/language-script";
 import { SiteHeader, type AppNav } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { Analytics } from "@/components/Analytics";
 
 /**
  * The <html> document shared by both root layouts (English and /<lang>/).
@@ -19,6 +20,7 @@ export function SiteShell({ lang, children }: { lang: Lang; children: ReactNode 
       <body className="flex min-h-screen flex-col">
         {children}
         <SiteFooter />
+        <Analytics />
       </body>
     </html>
   );

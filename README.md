@@ -32,6 +32,17 @@ is computed from the last Jekyll commit in git history, so CI checks out with
 `fetch-depth: 0`), if an internal `href="/..."` points at a missing file, or if an
 `href="#id"` has no matching element.
 
+## Analytics
+
+Page views go to Firebase Analytics (GA4 `gtag.js`) and Amplitude (page views and sessions
+only, no session replay), from `components/Analytics.tsx`. The IDs are read at build time:
+
+- `NEXT_PUBLIC_GA_ID`: the Firebase web app's measurement ID (`G-…`)
+- `NEXT_PUBLIC_AMPLITUDE_KEY`: the Amplitude project API key
+
+CI takes them from the repo's Actions **Variables** (they are public, so not Secrets).
+When they are unset, as in `bun run dev` and local builds, no analytics script is rendered.
+
 ## Layout
 
 ```

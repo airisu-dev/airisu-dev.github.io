@@ -39,7 +39,7 @@ export type AppInfo = {
 
 export const appInfo: Record<AppId, AppInfo> = {
   "no-more-hdr": { name: "No More HDR", appStoreUrl: "https://apps.apple.com/app/id6820140283", reportFormId: "KYqpBg" },
-  micmate: { name: "MicMate", reportFormId: "0VOaXy" },
+  micmate: { name: "MicMate", appStoreUrl: "https://apps.apple.com/us/app/micmate/id6839662430", reportFormId: "0VOaXy" },
 };
 
 /** The report form as a standalone page on tally.so. */
